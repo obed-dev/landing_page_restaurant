@@ -1,0 +1,5 @@
+export * from './NabvarComponent/Navbar'
+export * from './MenuComponent/Menu'
+export * from './ContactComponent/Contact'
+export * from './AboutComponent/About'
+export * from './FooterComponent/Footer'
